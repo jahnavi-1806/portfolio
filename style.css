@@ -1,0 +1,117 @@
+/* Soft pastel theme */
+body {
+    margin: 0;
+    background: #fdf7fa; /* Very soft pink */
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+/* Centered white box */
+.portfolio-box {
+    width: 90%;
+    max-width: 750px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #ffcfe4;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 26px;
+    color: #444;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.btn-group {
+    margin-top: 10px;
+}
+
+.btn, .btn-outline {
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 5px;
+}
+
+/* Filled button */
+.btn {
+    background: #ff9fbb;
+    color: white;
+}
+
+/* Outline button */
+.btn-outline {
+    border: 2px solid #ff9fbb;
+    color: #ff77a5;
+}
+
+/* Sections */
+.section {
+    margin: 30px 0;
+}
+
+.section h2 {
+    border-left: 5px solid #ffb5d1;
+    padding-left: 10px;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+/* Project Cards */
+.projects {
+    display: grid;
+    gap: 15px;
+}
+
+.project-card {
+    padding: 15px;
+    background: #fff4f9;
+    border-radius: 12px;
+    border: 1px solid #ffddec;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #fff;
+    border: 2px solid #ffd8e8;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #888;
+    font-size: 14px;
+}
